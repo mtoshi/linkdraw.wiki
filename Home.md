@@ -36,12 +36,12 @@ And add follows(set up some values).
 <script type="text/javascript">
   $(function(){
      $("#linkdraw").linkDraw({
-       "config": "config.json",
-       "position": "position.json",
-       //"positionSave": false,
-       "width": 1200,
-       "height": 600,
-       "interval": 300 // seconds
+       "config": "config.json",      // configuration json file.
+       "position": "position.json",  // position json file.
+       //"positionSave": false,      // position save button.(default enable)
+       "width": 1200,                // svg width
+       "height": 600,                // svg height
+       "interval": 300               // get configuration interval(seconds)
      });
   });
 </script>
