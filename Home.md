@@ -37,10 +37,10 @@ And please set up some values.
      $("#linkdraw").linkDraw({
        "config": "config.json",
        "position": "position.json",
-       "positionSave": false,
+       //"positionSave": false,
        "width": 1200,
        "height": 600,
-       "interval": 300
+       "interval": 300 // seconds
      });
   });
 </script>
