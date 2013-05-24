@@ -47,7 +47,7 @@ And add follows(set up some values).
 </script>
 ```
 
-Html body side is as follows. 
+HTML body side is as follows. 
 ```
 <body>
   <div id="linkdraw"></div>
