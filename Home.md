@@ -30,3 +30,18 @@ Please import as follows.
 <script type="text/javascript" src="http://d3js.org/d3.v3.min.js"></script>
 <script type="text/javascript" src="js/linkdraw.js"></script>
 ```
+And please set up some values. 
+```
+<script type="text/javascript">
+  $(function(){
+     $("#linkdraw").linkDraw({
+       "config": "config.json",
+       "position": "position.json",
+       "positionSave": false,
+       "width": 1200,
+       "height": 600,
+       "interval": 300
+     });
+  });
+</script>
+```
