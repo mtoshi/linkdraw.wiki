@@ -54,6 +54,16 @@ HTML body side is as follows.
 </body>
 ```
 
-# How to use configuration
+# Configuration
+
+Minimum configuration is as follows.
+
+```
+{
+  "lines": [
+    { "source": "A", "target": "B","color": "blue", "width": "1", "descr": "blue line", "link": "" }
+  ]
+}
+```
 
 
