@@ -4,7 +4,7 @@ Welcome to the linkdraw wiki!
 ## Installing
 1. Get linkdraw.
 ```
-git clone git://github.com/mtoshi/linkdraw.git ./linkdraw
+git clone git://github.com/mtoshi/linkdraw.git
 ```
 
 2. Setup linkdraw.
@@ -15,7 +15,7 @@ bash utils/setup.sh ./dirname
 
 3. See linkdraw.
 ```
-http://........./dirname/index.html
+http://example.org/dirname/index.html
 ```
 
 # Browser Support
