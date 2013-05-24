@@ -30,7 +30,8 @@ Please import as follows.
 <script type="text/javascript" src="http://d3js.org/d3.v3.min.js"></script>
 <script type="text/javascript" src="js/linkdraw.js"></script>
 ```
-And please set up some values. 
+
+And add follows(set up some values). 
 ```
 <script type="text/javascript">
   $(function(){
@@ -44,4 +45,11 @@ And please set up some values.
      });
   });
 </script>
+```
+
+Html body side is as follows. 
+```
+<body>
+  <div id="linkdraw"></div>
+</body>
 ```
