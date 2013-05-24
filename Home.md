@@ -22,7 +22,7 @@ http://........./dirname/index.html
 
 Linkdraw supports modern browsers, FireFox, Chrome, Safari and IE9.
 
-## How to use linkdraw
+# How to use linkdraw
 Linkdraw is dependent on jQuery and d3.
 Please import as follows. 
 ```
@@ -53,3 +53,7 @@ HTML body side is as follows.
   <div id="linkdraw"></div>
 </body>
 ```
+
+# How to use configuration
+
+
