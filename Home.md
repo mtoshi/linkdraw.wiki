@@ -15,7 +15,7 @@ bash utils/setup.sh ./dirname
 
 3. See linkdraw.
 ```
-http://example.org/dirname/index.html
+http://example.org/dirname/sample.html
 ```
 
 # Browser Support
