@@ -36,13 +36,15 @@ And add follows(set up some values).
 <script type="text/javascript">
   $(function(){
      $("#linkdraw").linkDraw({
-       "config": "config.json",       // configuration json file.
-       "position": "position.json",   // position json file.
-       "positionWriter": "write.cgi", // position writer for save.
-       //"positionSave": false,       // position save button.(default enable)
-       "width": 1200,                 // svg width
-       "height": 600,                 // svg height
-       "interval": 300                // get configuration interval(seconds)
+       "configPath": "config.json",       // configuration json file.
+       "positionPath": "position.json",   // position json file.
+       "positionWriter": "write.cgi",     // position writer for save.
+       //"positionSave": false,           // position save button.(default enable)
+       //"zoom": false,                   // zoom. (default enable)
+       //"drag": false,                   // darg. (default enable)
+       "width": 1200,                     // svg width
+       "height": 600,                     // svg height
+       "interval": 300                    // get configuration interval(seconds)
      });
   });
 </script>
