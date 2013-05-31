@@ -41,7 +41,7 @@ And add follows(set up some values).
        "positionWriter": "write.cgi",     // position writer for save.
        //"positionSave": false,           // position save button.(default enable)
        //"zoom": false,                   // zoom. (default enable)
-       //"drag": false,                   // darg. (default enable)
+       //"drag": false,                   // drag. (default enable)
        "width": 1200,                     // svg width
        "height": 600,                     // svg height
        "interval": 300                    // get configuration interval(seconds)
