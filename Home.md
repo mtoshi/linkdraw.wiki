@@ -27,7 +27,7 @@ Linkdraw is dependent on jQuery and d3.
 Please import as follows. 
 ```
 <script type="text/javascript" src="http://code.jquery.com/jquery-1.9.1.min.js"></script>
-<script type="text/javascript" src="http://d3js.org/d3.v3.min.js"></script>
+<script type="text/javascript" src="http://linkdraw.org/d3/d3-3.1.10.min.js"></script>
 <script type="text/javascript" src="js/linkdraw.js"></script>
 ```
 
