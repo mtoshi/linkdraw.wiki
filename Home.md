@@ -2,7 +2,7 @@ Welcome to the linkdraw wiki!
 
 # Install
 
-## Installing for Github
+## for Github
 1. Get linkdraw.
 ```
 git clone git://github.com/mtoshi/linkdraw.git
@@ -19,14 +19,14 @@ bash utils/setup.sh ./dirname
 http://example.org/dirname/sample.html
 ```
 
-## Installing for Debian
+## for Debian
 
-Install jQuery.
+1. Install jQuery.
 ```
 sudo apt-get install libjs-jquery -y
 ```
 
-Install D3 and Linkdraw.
+2. Install D3 and Linkdraw.
 
 Get D3
 ```
@@ -43,7 +43,7 @@ Install
 sudo dpkg -i libjs-d3_3.1.10-1_all.deb libjs-linkdraw_0.2.4-1_all.deb
 ```
 
-execute utils/setup.sh:
+3. execute utils/setup.sh:
 ```
 sudo bash /usr/share/linkdraw/utils/setup.sh dirname
 ```
