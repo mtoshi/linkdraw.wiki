@@ -26,8 +26,7 @@ http://example.org/dirname/sample.html
 sudo apt-get install libjs-jquery -y
 ```
 
-2. Install D3 and Linkdraw.
-
+2. Install D3 and Linkdraw.  
 Get D3
 ```
 wget http://code.linkdraw.org/deb/libjs-d3_3.1.10-1_all.deb
