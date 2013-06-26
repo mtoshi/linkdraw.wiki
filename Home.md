@@ -27,22 +27,18 @@ sudo apt-get install libjs-jquery -y
 ```
 
 2. Install D3 and Linkdraw.
-
 Get D3
 ```
 wget http://code.linkdraw.org/deb/libjs-d3_3.1.10-1_all.deb
 ```
-
 Get Linkdraw
 ```
 wget http://code.linkdraw.org/deb/libjs-linkdraw_0.2.4-1_all.deb
 ```
-
 Install
 ```
 sudo dpkg -i libjs-d3_3.1.10-1_all.deb libjs-linkdraw_0.2.4-1_all.deb
 ```
-
 3. execute utils/setup.sh:
 ```
 sudo bash /usr/share/linkdraw/utils/setup.sh dirname
