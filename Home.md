@@ -24,11 +24,18 @@ Linkdraw supports modern browsers, FireFox, Chrome, Safari and IE9.
 
 # How to use linkdraw
 Linkdraw is dependent on jQuery and d3.
+
+Please get these javascripts.
+```
+wget http://code.jquery.com/jquery-1.10.1.min.js
+wget http://code.linkdraw.org/d3/d3-3.1.10.min.js
+wget http://code.linkdraw.org/linkdraw.js
+```
 Please import as follows. 
 ```
-<script type="text/javascript" src="http://code.jquery.com/jquery-1.9.1.min.js"></script>
-<script type="text/javascript" src="http://linkdraw.org/d3/d3-3.1.10.min.js"></script>
-<script type="text/javascript" src="js/linkdraw.js"></script>
+<script type="text/javascript" src="http://code.jquery.com/jquery-1.10.1.min.js"></script>
+<script type="text/javascript" src="http://code.linkdraw.org/d3/d3-3.1.10.min.js"></script>
+<script type="text/javascript" src="http://code.linkdraw.org/linkdraw.js"></script>
 ```
 
 And add follows(set up some values). 
