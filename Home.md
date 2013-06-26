@@ -44,6 +44,24 @@ sudo dpkg -i libjs-d3_3.1.10-1_all.deb libjs-linkdraw_0.2.4-1_all.deb
 sudo bash /usr/share/linkdraw/utils/setup.sh dirname
 ```
 
+## sample ##
+After setup, you can see some samples.
+```
+http://example.org/dirname/sample.html
+```
+
+## demo ##
+Also, you can see linkdraw demo.  
+This demo changes status of map automatically in seconds.  
+Please execute "demo.py".
+```
+python utils/demo.py dirname/configs/demo_config.json
+```
+And access your web server.
+```
+http://example.org/dirname/demo.html
+```
+
 
 # Browser Support
 
