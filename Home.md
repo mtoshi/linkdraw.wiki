@@ -128,9 +128,8 @@ Minimum configuration is as follows.
 ```
 
 You can see configuration samples.
-```
-http://linkdraw.org/sample.html
-```
+[samples]http://linkdraw.org/sample.html
+
 
 
 
