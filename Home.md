@@ -127,8 +127,7 @@ Minimum configuration is as follows.
 }
 ```
 
-You can see configuration samples.   
-[samples](http://linkdraw.org/sample.html)
+You can see configuration [samples](http://linkdraw.org/sample.html).
 
 
 
