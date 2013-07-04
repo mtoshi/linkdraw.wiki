@@ -119,7 +119,6 @@ HTML body side is as follows.
 # Configuration
 
 Minimum configuration is as follows.
-
 ```
 {
   "lines": [
@@ -127,5 +126,11 @@ Minimum configuration is as follows.
   ]
 }
 ```
+
+You can see configuration samples.
+```
+http://linkdraw.org/sample.html
+```
+
 
 
