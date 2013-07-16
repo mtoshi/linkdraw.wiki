@@ -117,8 +117,11 @@ HTML body side is as follows.
 ```
 
 # Configuration
-
-Minimum configuration is as follows.
+In the above-mentioned setup, it becomes the file name ”config.json”. 
+```
+vi config.json
+```
+And minimum configuration is as follows.
 ```
 {
   "lines": [
@@ -126,13 +129,21 @@ Minimum configuration is as follows.
   ]
 }
 ```
-
 You can see configuration [samples](http://linkdraw.org/sample.html).
 
 
 # Position
 
-Position is determined at random.  
+In the above-mentioned setup, it becomes the file name ”position.json”. 
+A command required for a position file is "touch" only.
+```
+touch position.json
+```
+Because position is determined at random when the position data is empty. 
+After random drawing, you can move each node with dragging and dropping.
+And you can keep your preferred arrangement with "SAVE" button.
+Position file will be written in at the time of this save action.    
+
 But, it will be difficult to determine arrangement, when many nodes exist.   
 If you would like to specify arrangement, please edit a position file as follows.  
 ```
