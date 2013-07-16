@@ -130,5 +130,32 @@ Minimum configuration is as follows.
 You can see configuration [samples](http://linkdraw.org/sample.html).
 
 
+# Position
 
+Position is determined at random.  
+But, it will be difficult to determine arrangement, when many nodes exist.   
+If you would like to specify arrangement, please edit a position file as follows.  
+```
+{
+  "position": {
 
+    "DC1-R1": {"y": 100, "x": 100}, 
+    "DC1-R2": {"y": 100, "x": 150}, 
+    "DC1-SW1": {"y": 150, "x": 100}, 
+    "DC1-SW2": {"y": 150, "x": 150}, 
+
+    "DC2-R1": {"y": 200, "x": 200}, 
+    "DC2-R2": {"y": 200, "x": 250}, 
+    "DC2-SW1": {"y": 250, "x": 200}, 
+    "DC2-SW2": {"y": 250, "x": 250}, 
+
+    "DC3-R1": {"y": 300, "x": 300}, 
+    "DC3-R2": {"y": 300, "x": 350}, 
+    "DC3-SW1": {"y": 350, "x": 300}, 
+    "DC3-SW2": {"y": 350, "x": 350}
+
+  }, 
+  "scale": 1, 
+  "translate": [0, 0]
+}
+```
