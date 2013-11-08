@@ -2,7 +2,7 @@ Welcome to the Linkdraw wiki!
 
 Linkdraw is draw tool by json configuration.   
 [Sample](http://linkdraw.org/sample.html) and 
-[Demo](http://linkdraw.org/demo.html)
+[Demo(5 mins interval)](http://linkdraw.org/demo.html)
 
 # Install
 
