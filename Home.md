@@ -133,12 +133,11 @@ And minimum configuration is as follows.
   ]
 }
 ```
-You can see configuration [samples](http://linkdraw.org/sample.html).
-
 Not available characters as link source, target and node name.
 ```
 @#!~$%^*=[]+|“‘.,><:;/{}`¥?
 ```
+You can see configuration [samples](http://linkdraw.org/sample.html).
 
 # Position
 
