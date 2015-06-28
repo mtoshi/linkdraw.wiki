@@ -129,12 +129,16 @@ And minimum configuration is as follows.
 ```
 {
   "lines": [
-    { "source": "A", "target": "B","color": "blue", "width": "1", "descr": "blue line", "link": "" }
+    { "source": "A", "target": "B","color": "blue", "width": "1", "descr": "blue line", "link": "http://..." }
   ]
 }
 ```
 You can see configuration [samples](http://linkdraw.org/sample.html).
 
+Not available characters as link source, target and node name.
+```
+@#!~$%^*=[]+|“‘.,><:;/{}`¥?
+```
 
 # Position
 
